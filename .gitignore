@@ -1,4 +1,11 @@
 venv/
+.venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+.ruff_cache/
 espectrogramas/
+LA/
+*.pth
+*.zip
+.DS_Store

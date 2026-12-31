@@ -1,0 +1,16 @@
+data:
+  train_audio_dir: "./LA/ASVspoof2019_LA_train/flac"
+  train_protocol: "./LA/ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.train.trn.txt"
+  val_audio_dir: "./LA/ASVspoof2019_LA_dev/flac"
+  val_protocol: "./LA/ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.dev.trl.txt"
+  eval_audio_dir: "./LA/ASVspoof2019_LA_eval/flac"
+  eval_protocol: "./LA/ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.eval.trl.txt"
+
+training:
+  batch_size: 32
+  learning_rate: 0.0001
+  num_epochs: 15
+  weight_decay: 0.0001
+  num_workers: 0
+  seed: 42
+  checkpoint_path: "best_model_deepfake.pth"
